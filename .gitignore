@@ -1,0 +1,92 @@
+# ---- OS files ----
+.DS_Store
+Thumbs.db
+
+# ---- IDE settings ----
+.vs/
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.VC.db
+*.VC.VC.opendb
+*.VC.db-wal
+
+# JetBrains Rider/Resharper
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+
+# ---- Build output ----
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+artifacts/
+
+# ---- .NET / MSBuild ----
+project.lock.json
+project.fragment.lock.json
+*.ide/
+*.rsuser
+*.opendb
+*.tlog
+*.lastcodeanalysissucceeded
+*.FileListAbsolute.txt
+*.CacheFile
+
+# Debugging/traces
+*.psess
+*.vsp
+*.vspx
+*.svclog
+*.etl
+
+# Symbols (bin/obj already ignored; keep this if symbols leak elsewhere)
+*.ilk
+*.pdb
+
+# ---- NuGet ----
+*.nupkg
+*.snupkg
+**/packages/*
+!**/packages/build/
+!**/packages/repositories.config
+.nuget/
+*.nuget.props
+*.nuget.targets
+
+# ---- ASP.NET / Publish ----
+[Pp]ublish*/
+Properties/PublishProfiles/
+wwwroot/dist/
+
+# ---- Entity Framework Core ----
+# Keep migration .cs files tracked; only ignore their build outputs if present
+[Mm]igrations/**/bin/
+[Mm]igrations/**/obj/
+
+# ---- Coverage / reports ----
+coverage/
+TestResults/
+*.coverage
+*.coveragexml
+*.trx
+
+# ---- Logs ----
+*.log
+
+# ---- Environment / secrets ----
+.env
+.env.*
+secrets.json
+appsettings.*.local.json
+
+# ---- Node / tooling (if present) ----
+node_modules/
+
+
